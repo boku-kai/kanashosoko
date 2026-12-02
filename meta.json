@@ -1,0 +1,31 @@
+{
+ "id": "w149",
+ "repo": "kanashosoko",
+ "repository": "https://github.com/boku-kai/kanashosoko",
+ "title": "仮名消息 (北山抄紙背など)",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Fujiwara_Yukinari_Kana_letter.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Fujiwara_Yukinari_Kana_letter.jpg",
+   "width": 380,
+   "height": 350,
+   "license": "Public domain",
+   "artist": "attributed to en:Fujiwara no Yukinari",
+   "credit": "[1]",
+   "description": "Letter written in kana syllabary (伝藤原行成筆仮名消息 denfujiwara no Yukinari hitsu kana shōsoku). Letter valued for its continues unbroken calligraphy. One hanging scroll, 28.2 × 420.0 cm (11.1 × 165.4 in). Located at Kyūkyodō (鳩居堂), Kyoto",
+   "date": "10th-11th century"
+  }
+ ],
+ "books": []
+}
